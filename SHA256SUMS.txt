@@ -1,0 +1,2 @@
+a87294d791da296cfb0404f61d5a8d5b81d2b89153443d95ea6ade3820736997  ai_agent_panel_v1.7.rbz
+5ed6c06890afeae00d2ac3eb1578e0def0da0dd3315f4ceaa9f627b05bbd5964  ai_agent_panel_v1.8.rbz
